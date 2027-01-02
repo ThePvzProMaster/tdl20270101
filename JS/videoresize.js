@@ -4,7 +4,7 @@ function forceRatio(element, wRatio, hRatio) {
   var target = $(element);
   var width = target.width();
   var calculatedHeight = (width * hRatio) / wRatio
-  if (Math.abs(target.height() - calculatedHeight) > 20) {
+  if (Math.abs(target.height() - calculatedHeight) > 1) {
     target.height((target.width() * hRatio) / wRatio);
   }
 }
